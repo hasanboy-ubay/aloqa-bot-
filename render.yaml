@@ -1,0 +1,16 @@
+services:
+  - type: web
+    name: aloqa-smart-bot
+    env: node
+    plan: free
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: BOT_TOKEN
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ADMIN_ID
+        value: "8792107785"
+      - key: ADMIN_USERNAME
+        value: "Ubkh1181"

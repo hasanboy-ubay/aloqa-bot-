@@ -1,0 +1,22 @@
+[
+  {
+    "id": 8792107785,
+    "firstName": "Khasanboy",
+    "username": "Ubkh1181",
+    "phone": "+998943764000",
+    "isOwner": true,
+    "joinedAt": "2026-12-01T02:56:00.000Z",
+    "lastName": "Kabilov",
+    "lastActive": "2026-12-01T15:11:53.461Z"
+  },
+  {
+    "id": 8625067569,
+    "firstName": "Kh",
+    "username": "kabilovkh",
+    "phone": "+998999916858",
+    "isOwner": false,
+    "joinedAt": "2026-12-01T02:56:00.000Z",
+    "lastName": "",
+    "lastActive": "2026-12-01T18:03:53.950Z"
+  }
+]
